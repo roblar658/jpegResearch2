@@ -1,3 +1,5 @@
+Focus on weakness in baseline jpeg, where 8x8 blocks is static chosen. Using quad tree to choose block sizes in an adaptive way.
+
 ## Test image 1
 <img width="956" height="539" alt="image" src="https://github.com/user-attachments/assets/f4e68a85-19db-4a2b-a1d2-8fdd05dbde74" />
 <img width="943" height="515" alt="image" src="https://github.com/user-attachments/assets/6f3b0f9c-eac6-46d2-9d98-35ee56bce0ec" />
